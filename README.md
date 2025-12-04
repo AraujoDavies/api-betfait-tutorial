@@ -15,6 +15,6 @@ No arquivo [.env](.env)
 
 ### Links uteis
 
-<!-- [Vídeo no youtube](...) -->
+[Vídeo no youtube](https://youtu.be/1F4uwZhkYPU)
 
 [Doc Betfair](https://betfair-developer-docs.atlassian.net/wiki/spaces/1smk3cen4v3lu3yomq5qye0ni/pages/2687915/Non-Interactive+bot+login)
